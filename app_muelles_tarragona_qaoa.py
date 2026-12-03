@@ -193,3 +193,6 @@ st.info(
     "**son 100 % adaptables a medida** a los sistemas reales de gestión de tráfico marítimo (PCS) de cualquier autoridad portuaria."
 )
 
+st.subheader("💬 Contacto y Colaboración Técnica")
+repo_url = "https://github.com" + "/nhemesysgonzalez-stack/proyecto8-muelles-port-tarragona-qaoa/issues"
+st.markdown(f"📩 **Autora:** Cindy De Mota ([nhemesysgonzalez@gmail.com](mailto:nhemesysgonzalez@gmail.com)) | 💬 **[Sugerencias y Personalización en GitHub]({repo_url})**")
